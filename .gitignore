@@ -3,3 +3,6 @@ dist/
 .astro/
 .env
 .env.*
+
+# Local working notes and camera scripts (shoot handoffs); not published
+notes/
